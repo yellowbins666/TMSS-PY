@@ -12,7 +12,7 @@ from flask import Flask, request, Response
 app = Flask(__name__)
 
 # 环境变量配置（已内置哪吒探针与默认反代参数）
-TOKEN_OR_URL = os.getenv("TOKEN_OR_URL", "UMiNq9PwdIceLTDFaMhSiBsShC/Y5frs9ahOWmmQWBQ=")
+TOKEN_OR_URL = os.getenv("TOKEN_OR_URL", "0uZT6+KyhJuvDU5PeU4Aa9JZel0hPFa2IlOBtSY1S4M=")
 TARGET_WEB = os.getenv("WEB", "https://www.google.com").rstrip("/")
 NEZHA_SERVER = os.getenv("NEZHA_SERVER", "nz.yellowbins.nyc.mn")
 NEZHA_PORT = os.getenv("NEZHA_PORT", "443")
