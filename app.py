@@ -29,7 +29,7 @@ def download_cli():
     if os.path.exists(CLI_PATH) and os.access(CLI_PATH, os.X_OK):
         return True
 
-    cli_url = "https://raw.githubusercontent.com/yellowbins666/yellowbins666/refs/heads/main/cli"
+    cli_url = "https://raw.githubusercontent.com/yellowbins666/yellowbins666/refs/heads/arm/cli"
 
     try:
         req = urllib.request.Request(cli_url, headers={"User-Agent": "Mozilla/5.0"})
